@@ -1,0 +1,277 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Bạn kể tên và vài kỷ niệm, mình viết lời riêng và làm thành bài hát tiếng Việt 2-3 phút. Nghe thử trước, ưng mới chuyển khoản. Từ 99k.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://barushai.github.io/bai-hat-mang-ten-ban/">
+<meta property="og:title" content="Bài Hát Mang Tên Bạn"><meta property="og:description" content="Bạn kể tên và vài kỷ niệm, mình viết lời riêng và làm thành bài hát tiếng Việt 2-3 phút. Nghe thử trước, ưng mới chuyển khoản. Từ 99k.">
+<meta property="og:image" content="https://barushai.github.io/bai-hat-mang-ten-ban/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head><body>
+<title>Bài Hát Mang Tên Bạn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style>
+/* Layout: one narrow column like a gift card; the tracklist is the visual anchor, ribbon red marks the one action per section */
+:root{
+  --paper:#f5f3fa; --card:#ffffff; --ink:#1c2140; --muted:#5d6283; --line:#dcdae8;
+  --ribbon:#d8434a; --ribbon-ink:#ffffff; --gold:#a8771d; --soft:#ece9f6;
+  --display:"Baloo 2","Be Vietnam Pro",system-ui,sans-serif;
+  --body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#14172b; --card:#1d2140; --ink:#eef0fb; --muted:#a6abc9; --line:#33385e;
+  --ribbon:#ef5d63; --ribbon-ink:#1a0d0e; --gold:#e0b45a; --soft:#262b4f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#14172b; --card:#1d2140; --ink:#eef0fb; --muted:#a6abc9; --line:#33385e;
+  --ribbon:#ef5d63; --ribbon-ink:#1a0d0e; --gold:#e0b45a; --soft:#262b4f; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--body);padding:0 16px}
+main{max-width:680px;margin:0 auto;padding-block:32px 64px;display:flex;flex-direction:column;gap:44px}
+h1,h2{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,7vw,3rem);font-weight:800}
+h2{font-size:1.55rem;font-weight:800}
+p{margin:0}
+.eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.lead{color:var(--muted);font-size:1.06rem;max-width:56ch}
+section{display:flex;flex-direction:column;gap:16px}
+.hero{gap:18px}
+.name{color:var(--ribbon)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ribbon);color:var(--ribbon-ink);
+  font:600 1rem var(--body);border:0;border-radius:999px;padding:12px 22px;text-decoration:none;cursor:pointer}
+.cta.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* tracklist */
+.tracks{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.track{display:grid;grid-template-columns:2.2rem 1fr;gap:4px 12px;padding:16px 18px;border-top:1px solid var(--line)}
+.track:first-child{border-top:0}
+.no{font-family:var(--display);font-weight:800;color:var(--gold);font-size:1.2rem;font-variant-numeric:tabular-nums}
+.track h3{margin:0;font:600 1.05rem var(--body)}
+.meta{color:var(--muted);font-size:.86rem}
+.lyric{grid-column:2;font-style:italic;color:var(--muted);font-size:.92rem;white-space:pre-line;border-left:2px solid var(--soft);padding-left:10px}
+.track audio{grid-column:2;width:100%;height:40px;margin-top:6px}
+.pending{grid-column:2;font-size:.85rem;color:var(--gold)}
+
+/* steps */
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));counter-reset:s}
+.step{background:var(--soft);border-radius:14px;padding:14px 16px;min-width:0}
+.step b{display:block;font-family:var(--display);font-size:1.1rem}
+.step span{color:var(--muted);font-size:.9rem}
+
+/* packages */
+.packs{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.pack{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;cursor:pointer}
+.pack input{position:absolute;opacity:0;pointer-events:none}
+.pack:has(input:checked){border-color:var(--ribbon);box-shadow:0 0 0 3px color-mix(in srgb,var(--ribbon) 18%,transparent)}
+.pack:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
+.price{font-family:var(--display);font-size:1.7rem;font-weight:800;font-variant-numeric:tabular-nums}
+.pack small{color:var(--muted);font-size:.88rem}
+
+/* form */
+form{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field.full{grid-column:1/-1}
+label{font-weight:600;font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;width:100%}
+textarea{min-height:110px;resize:vertical}
+@media (max-width:520px){form{grid-template-columns:1fr}}
+.msg{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:14px;font-size:.9rem;white-space:pre-wrap;word-break:break-word;min-height:120px}
+.note{font-size:.86rem;color:var(--muted)}
+.ok{color:var(--gold);font-weight:600;font-size:.9rem}
+
+/* pay */
+.pay{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+@media (max-width:520px){.pay{grid-template-columns:1fr}}
+.qr{background:#fff;border-radius:12px;padding:10px;width:220px;max-width:100%;aspect-ratio:1}
+.qr img,.qr canvas{width:100%!important;height:auto!important;display:block}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.95rem}
+dt{color:var(--muted)}
+dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums;word-break:break-word}
+.copy{font:600 .8rem var(--body);background:var(--soft);color:var(--ink);border:0;border-radius:8px;padding:3px 9px;margin-left:6px;cursor:pointer}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+summary{font-weight:600;cursor:pointer}
+details p{margin-top:8px;color:var(--muted)}
+footer{color:var(--muted);font-size:.82rem;text-align:center}
+@media (prefers-reduced-motion:no-preference){.cta{transition:transform .15s}.cta:hover{transform:translateY(-1px)}}
+</style>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Quà Noel · Sinh nhật · Kỷ niệm · Tết</p>
+    <h1>Một bài hát có tên <span class="name">người bạn thương</span></h1>
+    <p class="lead">Bạn kể tên và vài kỷ niệm, mình viết lời riêng và làm thành bài hát tiếng Việt dài 2 đến 3 phút. Có bản nghe thử trước, ưng rồi mới chuyển khoản.</p>
+    <div class="row">
+      <a class="cta" href="#dat-bai">Đặt bài từ 99.000₫</a>
+      <a class="cta ghost" href="#nghe-thu">Nghe bài mẫu</a>
+    </div>
+  </section>
+
+  <section id="nghe-thu">
+    <h2>Nghe bài mẫu</h2>
+    <p class="note">Đoạn 80 giây đầu. Hai bài đầu là mẫu đặt riêng: tên người nhận nằm ngay trong điệp khúc.</p>
+    <div class="tracks" id="tracks"></div>
+  </section>
+
+  <section>
+    <h2>Cách đặt</h2>
+    <div class="steps">
+      <div class="step"><b>1. Kể chuyện</b><span>Điền form bên dưới rồi gửi qua Zalo: tên, dịp tặng, vài kỷ niệm.</span></div>
+      <div class="step"><b>2. Nghe thử</b><span>Trong 24 giờ bạn nhận đoạn nghe thử 30 giây kèm lời bài hát.</span></div>
+      <div class="step"><b>3. Nhận bài</b><span>Ưng thì chuyển khoản, nhận file MP3 đầy đủ (và video lời nếu chọn gói 2).</span></div>
+    </div>
+  </section>
+
+  <section id="dat-bai">
+    <h2>Chọn gói</h2>
+    <div class="packs" role="radiogroup" aria-label="Gói bài hát">
+      <label class="pack"><input type="radio" name="pack" id="pack1" value="99000" checked>
+        <span class="price">99.000₫</span><b>Bài hát MP3</b><small>Lời viết riêng, 2 đến 3 phút, sửa lời miễn phí 1 lần.</small></label>
+      <label class="pack"><input type="radio" name="pack" id="pack2" value="199000">
+        <span class="price">199.000₫</span><b>Bài hát + video lời</b><small>Thêm video 16:9 chạy lời theo nhạc, đăng Facebook hay TikTok được ngay.</small></label>
+    </div>
+
+    <h2>Kể cho mình nghe</h2>
+    <form id="order" novalidate>
+      <div class="field"><label for="to">Tên người nhận</label><input id="to" placeholder="Ví dụ: Thảo" maxlength="40"></div>
+      <div class="field"><label for="from">Tên người tặng</label><input id="from" placeholder="Ví dụ: Minh" maxlength="40"></div>
+      <div class="field"><label for="occasion">Dịp tặng</label>
+        <select id="occasion"><option>Noel</option><option>Sinh nhật</option><option>Kỷ niệm yêu nhau</option><option>Tết</option><option>Cảm ơn bố mẹ</option><option>Khác</option></select></div>
+      <div class="field"><label for="voice">Giọng hát</label>
+        <select id="voice"><option>Giọng nữ</option><option>Giọng nam</option></select></div>
+      <div class="field full"><label for="mood">Không khí bài hát</label>
+        <select id="mood"><option>Ballad ngọt ngào</option><option>Pop vui tươi</option><option>Acoustic nhẹ nhàng</option><option>Sôi động, nhảy được</option></select></div>
+      <div class="field full"><label for="story">Vài kỷ niệm hoặc điều muốn nói</label>
+        <textarea id="story" maxlength="800" placeholder="Ví dụ: quen nhau ở Đà Lạt năm 2024, cô ấy mê trà sữa, hay gọi mình là 'bé gấu'..."></textarea></div>
+      <div class="field full"><label for="contact">Số Zalo của bạn</label><input id="contact" inputmode="tel" placeholder="Để mình gửi bản nghe thử" maxlength="20"></div>
+    </form>
+    <p class="note">Tin nhắn đặt bài (tự cập nhật khi bạn điền):</p>
+    <div class="msg" id="msg" aria-live="polite"></div>
+    <div class="row">
+      <button class="cta" type="button" id="copyMsg">Chép tin nhắn</button>
+      <a class="cta ghost" href="https://zalo.me/0946963682" target="_blank" rel="noopener">Mở Zalo 0946 963 682</a>
+    </div>
+    <p class="ok" id="copied" hidden>Đã chép. Dán vào Zalo và gửi là xong.</p>
+    <p class="note">Nếu nút Zalo không mở được, tìm số 0946 963 682 trong Zalo rồi dán tin nhắn vào.</p>
+  </section>
+
+  <section id="thanh-toan">
+    <h2>Chuyển khoản sau khi nghe thử</h2>
+    <div class="pay">
+      <div class="qr" id="qr" aria-label="Mã QR chuyển khoản MB Bank"></div>
+      <dl>
+        <dt>Ngân hàng</dt><dd>MB Bank</dd>
+        <dt>Số tài khoản</dt><dd><span id="acct">030909050204</span><button class="copy" type="button" data-copy="030909050204">Chép</button></dd>
+        <dt>MoMo</dt><dd><span>0946963682</span><button class="copy" type="button" data-copy="0946963682">Chép</button></dd>
+        <dt>Số tiền</dt><dd id="amt">99.000₫</dd>
+        <dt>Nội dung</dt><dd><span id="memo"></span><button class="copy" type="button" id="copyMemo">Chép</button></dd>
+      </dl>
+    </div>
+    <p class="note">Quét mã bằng app ngân hàng bất kỳ, số tiền và nội dung đã điền sẵn. App sẽ hiện tên chủ tài khoản để bạn kiểm tra trước khi chuyển.</p>
+  </section>
+
+  <section>
+    <h2>Câu hỏi hay gặp</h2>
+    <details><summary>Ai hát bài này?</summary><p>Giai điệu và giọng hát được tạo bằng AI. Lời bài hát được viết riêng theo câu chuyện bạn kể, có tên người nhận. Bài hát không bắt chước giọng ca sĩ nào.</p></details>
+    <details><summary>Bao lâu thì có bài?</summary><p>Bản nghe thử trong 24 giờ kể từ khi bạn gửi tin nhắn, thường sớm hơn. Bài đầy đủ gửi ngay sau khi nhận chuyển khoản.</p></details>
+    <details><summary>Nghe thử không ưng thì sao?</summary><p>Bạn không phải trả gì. Muốn đổi lời hay đổi không khí thì nói mình làm lại một lần.</p></details>
+    <details><summary>Mình được dùng bài hát thế nào?</summary><p>Bài hát là quà của bạn: gửi người nhận, đăng Facebook, TikTok, phát trong tiệc đều được.</p></details>
+  </section>
+
+  <footer>Bài Hát Mang Tên Bạn · đặt bài qua Zalo 0946 963 682</footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const DEMOS = [
+  {title:"Noel Này Có Thảo", meta:"Mẫu đặt riêng: Minh tặng người yêu · ballad giọng nam", file:"demos/noel-nay-co-thao.mp3",
+   lyric:"Noel này có Thảo, có Thảo bên anh\nPhố đông người mà sao thấy ấm lành"},
+  {title:"Sinh Nhật Vui Nhé, Linh", meta:"Mẫu đặt riêng: sinh nhật bạn thân · pop giọng nữ", file:"demos/sinh-nhat-vui-nhe-linh.mp3",
+   lyric:"Sinh nhật vui nhé, Linh ơi\nThêm một tuổi mới rạng ngời"},
+  {title:"Giáng Sinh Gõ Cửa", meta:"V-pop Noel sôi động", file:"demos/giang-sinh-go-cua.mp3",
+   lyric:"Giáng sinh gõ cửa, gõ cửa tim anh (leng keng)\nCó em bên cạnh, phố cũng long lanh"},
+  {title:"Bật Đèn Lên Đi Anh", meta:"Dance-pop Noel, giọng nữ trong", file:"demos/bat-den-len-di-anh.mp3",
+   lyric:"Bật đèn lên đi anh (lên đi anh)\nMột bóng thôi cũng đủ long lanh"},
+  {title:"Leng Keng Gọi Tên Em", meta:"Dance-pop Noel, giọng nữ ngọt", file:"demos/leng-keng-goi-ten-em.mp3",
+   lyric:"Leng keng gọi tên em (leng keng)\nChuông xe anh vang khắp phố đêm"},
+];
+const $ = id => document.getElementById(id);
+const tracks = $("tracks");
+DEMOS.forEach((d, i) => {
+  const el = document.createElement("div"); el.className = "track";
+  const no = document.createElement("span"); no.className = "no"; no.textContent = String(i + 1).padStart(2, "0");
+  const head = document.createElement("div");
+  const h = document.createElement("h3"); h.textContent = d.title;
+  const m = document.createElement("p"); m.className = "meta"; m.textContent = d.meta;
+  head.append(h, m);
+  const ly = document.createElement("p"); ly.className = "lyric"; ly.textContent = d.lyric;
+  el.append(no, head, ly);
+  if (d.file) { const a = document.createElement("audio"); a.controls = true; a.preload = "none"; a.src = d.file; el.append(a); }
+  else { const p = document.createElement("p"); p.className = "pending"; p.textContent = "Bản thu đang được tạo, có trong hôm nay."; el.append(p); }
+  tracks.append(el);
+});
+
+// VietQR (EMVCo) payload built in the page, so the account never goes to a third-party QR service
+const BIN = "970422", ACCT = "030909050204";
+const tlv = (id, v) => id + String(v.length).padStart(2, "0") + v;
+function crc16(s) {
+  let c = 0xFFFF;
+  for (let k = 0; k < s.length; k++) {
+    c ^= s.charCodeAt(k) << 8;
+    for (let i = 0; i < 8; i++) c = ((c & 0x8000) ? (c << 1) ^ 0x1021 : c << 1) & 0xFFFF;
+  }
+  return c.toString(16).toUpperCase().padStart(4, "0");
+}
+function vietqr(amount, memo) {
+  const m38 = tlv("00", "A000000727") + tlv("01", tlv("00", BIN) + tlv("01", ACCT)) + tlv("02", "QRIBFTTA");
+  const p = tlv("00", "01") + tlv("01", amount ? "12" : "11") + tlv("38", m38) + tlv("53", "704") +
+    (amount ? tlv("54", String(amount)) : "") + tlv("58", "VN") + (memo ? tlv("62", tlv("08", memo)) : "") + "6304";
+  return p + crc16(p);
+}
+const ascii = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D")
+  .toUpperCase().replace(/[^A-Z0-9 ]/g, "").replace(/\s+/g, " ").trim();
+
+let code = "";
+try { code = localStorage.getItem("bh_code") || ""; } catch (e) {}
+if (!code) { code = "BH" + Math.floor(1000 + Math.random() * 9000); try { localStorage.setItem("bh_code", code); } catch (e) {} }
+
+const fields = ["to", "from", "occasion", "voice", "mood", "story", "contact"];
+const vnd = n => n.toLocaleString("vi-VN") + "₫";
+function pack() { return document.querySelector('input[name="pack"]:checked'); }
+function memo() { return (code + " " + ascii($("to").value || "")).slice(0, 25).trim(); }
+let lastQR = "";
+function render() {
+  const p = pack(), amount = Number(p.value);
+  const v = Object.fromEntries(fields.map(f => [f, $(f).value.trim()]));
+  $("msg").textContent =
+    `Đặt bài hát tặng riêng (mã ${code})\n` +
+    `Gói: ${p.closest(".pack").querySelector("b").textContent} ${vnd(amount)}\n` +
+    `Người nhận: ${v.to || "…"}\nNgười tặng: ${v.from || "…"}\nDịp: ${v.occasion}\n` +
+    `Giọng: ${v.voice} · ${v.mood}\nKỷ niệm: ${v.story || "…"}\nZalo của mình: ${v.contact || "…"}`;
+  $("amt").textContent = vnd(amount);
+  $("memo").textContent = memo();
+  const payload = vietqr(amount, memo());
+  if (payload !== lastQR && window.QRCode) {
+    lastQR = payload; $("qr").textContent = "";
+    new QRCode($("qr"), {text: payload, width: 400, height: 400, colorDark: "#1c2140", colorLight: "#ffffff", correctLevel: QRCode.CorrectLevel.M});
+  }
+}
+fields.forEach(f => $(f).addEventListener("input", render));
+document.querySelectorAll('input[name="pack"]').forEach(r => r.addEventListener("change", render));
+render();
+if (!window.QRCode) $("qr").textContent = "Không tải được mã QR. Dùng số tài khoản bên cạnh.";
+
+function copy(text, done) {
+  try {
+    navigator.clipboard.writeText(text).then(done, () => fallback(text, done));
+  } catch (e) { fallback(text, done); }
+}
+function fallback(text, done) {
+  const t = document.createElement("textarea"); t.value = text; document.body.append(t); t.select();
+  try { document.execCommand("copy"); done(); } catch (e) {} t.remove();
+}
+$("copyMsg").addEventListener("click", () => copy($("msg").textContent, () => { $("copied").hidden = false; }));
+$("copyMemo").addEventListener("click", e => copy(memo(), () => { e.target.textContent = "Đã chép"; }));
+document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", () => copy(b.dataset.copy, () => { b.textContent = "Đã chép"; })));
+</script>
+
+</body></html>
